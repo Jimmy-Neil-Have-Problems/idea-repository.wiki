@@ -1,0 +1,16 @@
+## Episode Structure
+- "Welcome to Jimmy & Neil Have Problems."
+- "Today we talk about **CRAZY IDEA** as we tackle the **PROBLEM**"
+- Background on Problem
+	- Jimmy
+- Levers
+	- Neil
+-  Bright Spots
+	- Jimmy
+- Solutions via Levers
+	- Include User Sourced Solutions from Twitter & Voice Memos
+	- Both
+- Rating (Made up scale)
+	- Both
+- Tease Next Episode
+	- Reference Voice Memo / Email & Twitter
